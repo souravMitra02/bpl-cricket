@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "player_type": "All-rounder",
+    "batting_type": "Left Hand",
+    "rating": 9.5,
+    "price": "$50,200",
+    "image": "https://i.ibb.co.com/G3fS3z4t/Shakib-Al-Hasan.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Tamim Iqbal",
+    "country": "Bangladesh",
+    "player_type": "Batsman",
+    "batting_type": "Left Hand",
+    "rating": 9.2,
+    "price": "$50,200",
+    "image": "https://i.ibb.co.com/VcCtVwRt/Tamim-Iqbal.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Mustafizur Rahman",
+    "country": "Bangladesh",
+    "player_type": "Bowler",
+    "batting_type": "Left Hand",
+    "rating": 9.0,
+    "price": "$50,200",
+    "image": "https://i.ibb.co.com/XksjKWk2/Mustafizur-Rahman.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Moeen Ali",
+    "country": "England",
+    "player_type": "All-rounder",
+    "batting_type": "Left Hand",
+    "rating": 8.8,
+    "price": "$70,000",
+    "image": "https://i.ibb.co.com/tppNmfJp/moeen-ali.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Towhid Hridoy",
+    "country": "Bangladesh",
+    "player_type": "Batsman",
+    "batting_type": "Right Hand",
+    "rating": 8.9,
+    "price": "$50,200",
+    "image": "https://i.ibb.co.com/PZPC8p01/Towhid-Hridoy.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Taskin Ahmed",
+    "country": "Bangladesh",
+    "player_type": "Bowler",
+    "batting_type": "Left Hand",
+    "rating": 9.1,
+    "price": "$50,200",
+    "image": "https://i.ibb.co.com/fYJFjJ02/Taskin-Ahmed.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Alex Hales",
+    "country": "England",
+    "player_type": "Batsman",
+    "batting_type": "Right Hand",
+    "rating": 9.0,
+    "price": "$70,000",
+    "image": "https://i.ibb.co.com/zhgtTRT2/Stunning-Alex-Hales.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Mehidy Hasan Miraz",
+    "country": "Bangladesh",
+    "player_type": "All-rounder",
+    "batting_type": "Right Hand",
+    "rating": 8.9,
+    "price": "$50,200",
+    "image": "https://i.ibb.co.com/Z60q8LFz/Mehidy-Hasan-Miraz.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Litton Das",
+    "country": "Bangladesh",
+    "player_type": "Wicketkeeper-Batsman",
+    "batting_type": "Right Hand",
+    "rating": 8.7,
+    "price": "$50,200",
+    "image": "https://i.ibb.co.com/V0mxfTns/Litton-Kumar-Das.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Rishad Hossain",
+    "country": "Bangladesh",
+    "player_type": "Bowler",
+    "batting_type": "Right Hand",
+    "rating": 8.6,
+    "price": "$50,200",
+    "image": "https://i.ibb.co.com/TD3Htys3/Rishad-Hossain.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Mohammad Nabi",
+    "country": "Afghanistan",
+    "player_type": "All-rounder",
+    "batting_type": "Right Hand",
+    "rating": 8.5,
+    "price": "$50,000",
+    "image": "https://i.ibb.co.com/7d0W0zHV/Mohammad-Nabi.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Mushfiqur Rahim",
+    "country": "Bangladesh",
+    "player_type": "Wicketkeeper-Batsman",
+    "batting_type": "Right Hand",
+    "rating": 9.0,
+    "price": "$50,200",
+    "image": "https://i.ibb.co.com/6JJXt97M/Mushfiqur-Rahim.jpg"
+  }
+]
